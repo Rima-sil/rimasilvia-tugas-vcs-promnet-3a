@@ -4,11 +4,14 @@ body {
     line-height: 1.6;
     background-color: #fffdf7;
     color: #333;
+
 }
 
 h1 {
-    color: #d35400;
+    color: white;
     text-align: center;
+    transition: 0.45;
+    background-color: #f39c12;
 }
 
 h2 {
@@ -18,7 +21,7 @@ h2 {
     padding-bottom: 5px;
 }
 
-/* Gambar menu */
+
 .gambar {
     text-align: center;
     margin: 20px 0;
